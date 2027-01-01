@@ -21,6 +21,15 @@ const experiences = [
     timeframe: "January 2026 - May 2026",
   },
   {
+    title: "Software Developer",
+    company: "CERASP",
+    tasks: [
+      "Developed full-stack inventory and client management applications for pharmacists and researchers, using a Python backend and a Vue.js frontend.",
+      "Streamlined daily workflows for pharmacists and researchers, improving efficiency by 10%.",
+    ],
+    timeframe: "November 2025 - January 2026",
+  },
+  {
     title: "Fullstack Developer Intern",
     company: "Tail’ed",
     tasks: [

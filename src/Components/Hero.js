@@ -13,14 +13,6 @@ function Hero() {
         creating innovative solutions and exploring new technologies. This
         portfolio showcases my projects and technical skills.
       </p>
-      <a
-        href="https://drive.google.com/file/d/1AUi0_dUaozZsdk4OxJocsvoyQv3xErkO/view?usp=sharing"
-        className="bg-transparent hover:bg-primary text-primary hover:no-underline py-5 px-10 border border-primary hover:border-transparent rounded max-w-max hover:text-background transition-colors text-3xl mb-10"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Check out my Resume!
-      </a>
     </section>
   );
 }

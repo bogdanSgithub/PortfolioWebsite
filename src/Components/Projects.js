@@ -1,5 +1,6 @@
 import { BsCodeSlash } from "react-icons/bs";
 import ProjectItem from "./ProjectItem";
+import hangoutsPic from "../pictures/hangouts.png";
 import mentalMilitaryPic from "../pictures/mentalMilitary.png";
 import marketPathPic from "../pictures/marketPath.png";
 import tabinatorPic from "../pictures/tabinator.png";
@@ -7,6 +8,14 @@ import myFridgePic from "../pictures/myFridge.jpg";
 import mySafePic from "../pictures/mySafe.jpg";
 
 const projects = [
+  {
+    title: "Hangouts",
+    description:
+      "Co-developed and launched a mobile application that helps students discover and organize hangouts, reaching 3,000+ users across 7 colleges. Developed Notification and Content Moderation microservices with Spring Boot to improve user experience.",
+    img: hangoutsPic,
+    tools: ["Spring Boot", "Microservices"],
+    websiteLink: "https://apps.apple.com/ca/app/hangouts/id6751759254",
+  },
   {
     title: "Mental Military",
     description:
