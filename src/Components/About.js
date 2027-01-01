@@ -1,5 +1,5 @@
 import { BsFillPersonFill } from "react-icons/bs";
-import mePic from "../pictures/me.png";
+import mePic from "../pictures/me.jpg";
 
 function About() {
   return (
