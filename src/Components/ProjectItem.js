@@ -36,16 +36,18 @@ function ProjectItem({ project }) {
           ))}
         </ul>
         <div className="flex flew-row items-center md:justify-end">
-          <a
-            href={project.githubLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:no-underline hover:text-primary flex items-center md:pr-5 transition-colors"
-          >
-            <div className="text-5xl max-md:text-4xl">
-              <BsGithub />
-            </div>
-          </a>
+          {project.githubLink && (
+            <a
+              href={project.githubLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:no-underline hover:text-primary flex items-center md:pr-5 transition-colors"
+            >
+              <div className="text-5xl max-md:text-4xl">
+                <BsGithub />
+              </div>
+            </a>
+          )}
           <a
             href={project.websiteLink}
             target="_blank"

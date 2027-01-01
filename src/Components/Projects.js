@@ -1,11 +1,20 @@
 import { BsCodeSlash } from "react-icons/bs";
 import ProjectItem from "./ProjectItem";
+import mentalMilitaryPic from "../pictures/mentalMilitary.png";
 import marketPathPic from "../pictures/marketPath.png";
 import tabinatorPic from "../pictures/tabinator.png";
 import myFridgePic from "../pictures/myFridge.jpg";
 import mySafePic from "../pictures/mySafe.jpg";
 
 const projects = [
+  {
+    title: "Mental Military",
+    description:
+      "A full-stack habit-building app for iOS and Android with over 100 daily users. Log daily habits across five pillars, earn ranks and badges, and join brigades with leaderboards and real-time group chat, powered by WebSockets, a PostgreSQL backend and serverless microservices.",
+    img: mentalMilitaryPic,
+    tools: ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+    websiteLink: "https://apps.apple.com/app/id6834525214",
+  },
   {
     title: "MyFridge",
     description:

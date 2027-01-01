@@ -11,10 +11,12 @@ function About() {
       <div className="flex flex-col md:flex-row items-center md:space-x-8 pt-6">
         <article className="md:w-1/2">
           <p className="text-secondText text-[clamp(14px,5vw,18px)] max-w-[580px] mb-8">
-            Hello! I’m Bogdan Feher, a passionate developer with a deep love for
-            coding and technology. In my second year at John Abbott College, I’m
-            actively engaged in software development and learning new
-            technologies. At the moment, I’m particularly excited about
+            Hello! I’m Bogdan Feher, a Computer Science student at
+            <span className="text-primary"> Concordia University</span> with a
+            deep love for coding and technology. Previously, I was a Software
+            Developer Intern at
+            <span className="text-primary"> Morgan Stanley</span>. At the
+            moment, I’m particularly excited about
             <span className="text-primary"> AI/ML</span> and
             <span className="text-primary"> Web Development</span>.
           </p>

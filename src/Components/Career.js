@@ -2,6 +2,25 @@ import { BsFileTextFill } from "react-icons/bs";
 
 const experiences = [
   {
+    title: "Software Developer Intern",
+    company: "Morgan Stanley",
+    tasks: [
+      "Integrated a new vendor trading flow enabling trading with multiple clients through a single connection, using IBM MQ and internal pub/sub infrastructure.",
+      "Decommissioned legacy services, coordinating with downstream teams to avoid any production impact.",
+      "Selected among interns to present at the Project Expo, demoing the vendor integration to senior leadership.",
+    ],
+    timeframe: "May 2026 - December 2026",
+  },
+  {
+    title: "Software Developer Intern",
+    company: "ChargeHub",
+    tasks: [
+      "Delivered paid subscriptions for the Android app, integrating the Google Play Billing API on the server to verify purchases and track subscription status, which grew company revenue by 20%.",
+      "Collaborated with mobile, product, and business teams to ship subscriptions ahead of schedule.",
+    ],
+    timeframe: "January 2026 - May 2026",
+  },
+  {
     title: "Fullstack Developer Intern",
     company: "Tail’ed",
     tasks: [
@@ -10,16 +29,9 @@ const experiences = [
     ],
     timeframe: "September 2024 - December 2024",
   },
-  {
-    title: "IT Helper",
-    company: "Revenu Quebéc",
-    tasks: [
-      "Installed and configured new devices and system components.",
-      "Maintained accurate inventory records using in-house applications for IT equipment.",
-      "Conducted daily warehouse operations, involving inventory management, organization, and ensuring efficient workflows for our IT team.",
-    ],
-    timeframe: "July 2024 - Present",
-  },
+];
+
+const leadership = [
   {
     title: "Director Of Technology, JACHacks",
     company: "John Abbott College",
@@ -32,16 +44,24 @@ const experiences = [
   },
 ];
 
-const education = {
-  title: "Computer Science",
-  company: "John Abbott College",
-  tasks: [
-    "3.8/4.0 GPA",
-    "2x Dean's List",
-    "$1500 semesterly awarded scholarship",
-  ],
-  timeframe: "August 2023 - May 2026",
-};
+const education = [
+  {
+    title: "Bachelor of Computer Science",
+    company: "Concordia University",
+    tasks: [],
+    timeframe: "Expected May 2029",
+  },
+  {
+    title: "Computer Science",
+    company: "John Abbott College",
+    tasks: [
+      "3.8/4.0 GPA",
+      "2x Dean's List",
+      "$1500 semesterly awarded scholarship",
+    ],
+    timeframe: "August 2023 - May 2026",
+  },
+];
 
 function ExperienceItem({ experience }) {
   return (
@@ -81,10 +101,16 @@ function Career() {
           {experiences.map((experience, index) => (
             <ExperienceItem key={index} experience={experience} />
           ))}
+          <h3 className="text-4xl pt-[2vh] pb-[4vh]">Leadership</h3>
+          {leadership.map((item, index) => (
+            <ExperienceItem key={index} experience={item} />
+          ))}
         </div>
         <div className="max-md:mt-[5vh]">
           <h3 className="text-4xl pb-[4vh]">Education</h3>
-          <ExperienceItem experience={education} />
+          {education.map((item, index) => (
+            <ExperienceItem key={index} experience={item} />
+          ))}
         </div>
       </div>
     </section>
