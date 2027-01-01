@@ -75,27 +75,27 @@ function Navbar() {
           </Link>
         </div>
         <div className="flex items-center max-md:text-4xl text-3xl">
-          <BsCodeSlash className="fill-primary" />
+          <BsFileTextFill className="fill-primary" />
           <Link
-            to="Projects"
+            to="Career"
             smooth={true}
             duration={750}
             className="hover:no-underline hover:text-primary p-2 transition-colors hover:cursor-pointer"
             onClick={() => setIsOpen(false)}
           >
-            Projects
+            Career
           </Link>
         </div>
         <div className="flex items-center max-md:text-4xl text-3xl">
-          <BsFileTextFill className="fill-primary" />
+          <BsCodeSlash className="fill-primary" />
           <Link
-            to="Career"
+            to="Projects"
             smooth={true}
             duration={1000}
             className="hover:no-underline hover:text-primary p-2 transition-colors hover:cursor-pointer"
             onClick={() => setIsOpen(false)}
           >
-            Career
+            Projects
           </Link>
         </div>
         <div className="flex items-center max-md:text-4xl text-3xl">

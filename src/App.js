@@ -25,12 +25,12 @@ function App() {
           <About />
         </section>
         <hr className="my-4 border-t border-primary" />
-        <section id="Projects">
-          <Projects />
-        </section>
-        <hr className="my-4 border-t border-primary" />
         <section id="Career">
           <Career />
+        </section>
+        <hr className="my-4 border-t border-primary" />
+        <section id="Projects">
+          <Projects />
         </section>
         <hr className="my-4 border-t border-primary" />
         <section id="Contact">
